@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سنة سعيدة يا سجى 🌸</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ font-family:Tahoma,Arial;
+ text-align:center;
+ color:#fff;
+ padding:25px 15px;
+ background:linear-gradient(135deg,#17152f,#50345f,#b36c91);
+ overflow-x:hidden;
+}
+.container{
+ max-width:550px;
+ margin:45px auto;
+ padding:28px 20px;
+ border:1px solid #ffffff70;
+ border-radius:25px;
+ background:#ffffff18;
+ box-shadow:0 0 30px #f8c8e455;
+}
+h1{color:#ffe0ed;text-shadow:0 0 15px #ffb6d5}
+.year{font-size:65px;color:#ffe6a8;margin:15px}
+.flowers{font-size:55px;margin:20px}
+p{font-size:18px;line-height:2}
+button{
+ background:#f6b5d0;
+ color:#44233c;
+ border:0;
+ padding:15px 25px;
+ border-radius:30px;
+ font-size:17px;
+ cursor:pointer;
+ margin:15px;
+}
+#message{
+ display:none;
+ background:#fff5fa;
+ color:#603b54;
+ border-radius:18px;
+ padding:20px;
+ margin-top:20px;
+ line-height:2.2;
+}
+.star{
+ position:fixed;
+ top:-20px;
+ animation:fall 8s linear infinite;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<div class="flowers">🌸 🌷 🌸</div>
+
+<div class="container">
+
+<h1>سنة جديدة سعيدة يا سجى ✨</h1>
+
+<div class="year">2027</div>
+
+<h2>بداية جديدة وأمنيات أجمل 💜</h2>
+
+<p>
+مع بداية السنة الجديدة، حبيت أخصصلك هالمساحة الصغيرة
+وأتمنالك أيام حلوة قد قلبك.
+</p>
+
+<div class="flowers">🌷 🌼 🌷</div>
+
+<button onclick="showMessage()">
+افتحي مفاجأتك ✨
+</button>
+
+<div id="message">
+<h2>إلى سجى 🌸</h2>
+
+<p>
+كل عام وإنتِ بخير يا سجى ❤️
+
+<br><br>
+
+بتمنالك سنة مليانة سعادة وراحة بال ونجاح،
+وتكون كل أيامك أحلى من اللي قبلها.
+
+<br><br>
+
+إن شاء الله تحققي كل الأشياء اللي بتتمنيها،
+وتضلي دايماً مبتسمة ومبسوطة،
+وتكون هالسنة بداية لأشياء حلوة كثير بحياتك.
+
+<br><br>
+
+شكراً على وجودك وعلى كل اللحظات الحلوة،
+وإن شاء الله تضل صداقتنا مليانة ضحك وذكريات جميلة.
+
+<br><br>
+
+**سنة سعيدة يا سجى، وتستاهلي كل خير 🌷**
+</p>
+</div>
+
+</div>
+
+<h2>✨ سنة مليانة فرص حلوة ✨</h2>
+<p>ابتسمي، الجاي أجمل إن شاء الله 💜</p>
+
+<script>
+function showMessage(){
+ document.getElementById("message").style.display="block";
+}
+for(let i=0;i<22;i++){
+ let s=document.createElement("div");
+ s.className="star";
+ s.innerHTML=["✨","🌸","⭐","💜"][i%4];
+ s.style.left=Math.random()*100+"%";
+ s.style.animationDelay=Math.random()*8+"s";
+ s.style.fontSize="20px";
+ document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
